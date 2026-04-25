@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/housefinance-microservices/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/housefinance-microservices/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/housefinance-microservices",
+  "projects": {
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "auth-service": {
+      "type": "application",
+      "root": "apps/auth-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/auth-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/auth-service/tsconfig.app.json"
+      }
+    },
+    "budget-service": {
+      "type": "application",
+      "root": "apps/budget-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/budget-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/budget-service/tsconfig.app.json"
+      }
+    },
+    "housefinance-microservices": {
+      "type": "application",
+      "root": "apps/housefinance-microservices",
+      "entryFile": "main",
+      "sourceRoot": "apps/housefinance-microservices/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/housefinance-microservices/tsconfig.app.json"
+      }
+    }
+  }
+}
